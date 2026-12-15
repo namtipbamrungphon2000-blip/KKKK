@@ -1,0 +1,6 @@
+{
+  "name": "แผนที่ชีววิถี 3 มิติ — ชีวถี",
+  "description": "แผนที่ศูนย์การเรียนรู้เศรษฐกิจพอเพียง ชีวถี 3 มิติแบบโต้ตอบได้ สไตล์ Low-Poly สีสันสดใส พร้อมระบบกลางวัน-กลางคืนและป้ายชื่อภาษาไทย",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
